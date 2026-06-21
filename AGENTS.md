@@ -89,8 +89,11 @@ See [docs/agents.md](docs/agents.md) for the decision matrix and [references/orc
 skills/
   {skill-name}/           # kebab-case directory name
     SKILL.md              # Required: skill definition
-    scripts/              # Required: executable scripts
+    scripts/              # Optional: executable scripts
       {script-name}.sh    # Bash scripts (preferred)
+    references/           # Optional: skill-specific references
+    examples/             # Optional: reference implementations and usage patterns
+    resources/            # Optional: checklists, templates, or assets
   {skill-name}.zip        # Required: packaged for distribution
 ```
 
